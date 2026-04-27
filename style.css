@@ -1,0 +1,108 @@
+/* Basic Reset */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+body {
+  background-color: #f4f7fb;
+  color: #333;
+  padding: 30px;
+}
+
+/* Container limits the maximum width */
+.container {
+  max-width: 1000px; /* Widened slightly to fit two charts comfortably */
+  margin: 0 auto;
+}
+
+/* Header Styles */
+header {
+  text-align: center;
+  margin-bottom: 30px;
+}
+
+header h1 {
+  font-size: 2.5rem;
+  color: #2c3e50;
+  margin-bottom: 10px;
+}
+
+header p {
+  color: #7f8c8d;
+  font-size: 1.1rem;
+}
+
+/* Stats Cards Section */
+.stats-container {
+  display: flex;
+  justify-content: space-between;
+  gap: 20px;
+  margin-bottom: 30px;
+}
+
+.stat-card {
+  background: white;
+  flex: 1;
+  padding: 20px;
+  border-radius: 12px;
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.05);
+  text-align: center;
+  transition: transform 0.3s ease;
+}
+
+.stat-card:hover {
+  transform: translateY(-5px);
+}
+
+.stat-card h3 {
+  color: #7f8c8d;
+  font-size: 1.2rem;
+  margin-bottom: 15px;
+}
+
+.stat-card p {
+  font-size: 2rem;
+  font-weight: bold;
+  color: #2980b9;
+}
+
+/* Charts Wrapper */
+.charts-wrapper {
+  display: flex;
+  gap: 20px;
+}
+
+/* Chart Container Styles */
+.chart-container {
+  background: white;
+  flex: 1; /* Makes both chart containers take equal width */
+  padding: 30px;
+  border-radius: 12px;
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.05);
+  width: 50%;
+}
+
+.chart-container h2 {
+  text-align: center;
+  margin-bottom: 20px;
+  color: #34495e;
+}
+
+/* Make canvas responsive inside its container */
+canvas {
+  width: 100% !important;
+  max-height: 300px;
+}
+
+/* Mobile Responsiveness */
+@media (max-width: 768px) {
+  .stats-container, .charts-wrapper {
+    flex-direction: column;
+  }
+  .chart-container {
+    width: 100%;
+  }
+}
